@@ -1,4 +1,4 @@
-name: Daily Current Affairs
+name: Daily News
 on:
   schedule:
     - cron: "30 0 * * *"   # 6:00 AM IST
